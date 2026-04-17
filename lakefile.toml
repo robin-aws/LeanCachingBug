@@ -1,0 +1,6 @@
+name = "LeanCachingBug"
+version = "0.1.0"
+defaultTargets = ["CalculatorTest"]
+
+[[lean_lib]]
+name = "CalculatorTest"
